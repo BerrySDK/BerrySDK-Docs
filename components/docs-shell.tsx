@@ -28,7 +28,11 @@ export function DocsShell({
     >
       <DocsTitle>{title}</DocsTitle>
       <DocsDescription>{description}</DocsDescription>
-      <DocsBody>{children}</DocsBody>
+      <DocsBody>
+        <article className="prose prose-neutral max-w-none text-[15px] leading-7 dark:prose-invert">
+          {children}
+        </article>
+      </DocsBody>
     </DocsPage>
   );
 }

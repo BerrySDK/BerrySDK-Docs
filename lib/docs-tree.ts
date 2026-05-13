@@ -3,24 +3,24 @@ export const docsTree = {
   children: [
     {
       type: "folder",
-      name: "berryprotocol",
+      name: "BerryProtocol",
       icon: "Package2",
       children: [
-        { type: "page", name: "index", url: "/docs/berryprotocol" },
-        { type: "page", name: "getting-started", url: "/docs/berryprotocol/getting-started" },
-        { type: "page", name: "messaging", url: "/docs/berryprotocol/messaging" },
-        { type: "page", name: "ai-label", url: "/docs/berryprotocol/ai-label" }
+        { type: "page", name: "Overview", url: "/docs/berryprotocol" },
+        { type: "page", name: "Getting Started", url: "/docs/berryprotocol/getting-started" },
+        { type: "page", name: "Messaging", url: "/docs/berryprotocol/messaging" },
+        { type: "page", name: "AI Label", url: "/docs/berryprotocol/ai-label" }
       ]
     },
     {
       type: "folder",
-      name: "berryotp",
+      name: "BerryOTP",
       icon: "ShieldCheck",
       children: [
-        { type: "page", name: "index", url: "/docs/berryotp" },
-        { type: "page", name: "quick-start", url: "/docs/berryotp/quick-start" },
-        { type: "page", name: "flows", url: "/docs/berryotp/flows" },
-        { type: "page", name: "security", url: "/docs/berryotp/security" }
+        { type: "page", name: "Overview", url: "/docs/berryotp" },
+        { type: "page", name: "Quick Start", url: "/docs/berryotp/quick-start" },
+        { type: "page", name: "Flows", url: "/docs/berryotp/flows" },
+        { type: "page", name: "Security", url: "/docs/berryotp/security" }
       ]
     }
   ]
